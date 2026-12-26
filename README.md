@@ -3,8 +3,8 @@
 An AI front-desk assistant for clinics, sold to UK/EU small businesses.
 Phase 1: a chat widget that answers questions from the clinic's own knowledge base (RAG),
 collects leads, escalates emergencies, and always discloses it is an AI.
-**youtube Live demo:** [https://www.youtube.com/watch?v=SEJeC2w_OSU&list=PLWcPfBV5VbQQ&index=3)
 
+**youtube Live demo:** [https://www.youtube.com/watch?v=SEJeC2w_OSU&list=PLWcPfBV5VbQQ&index=3)
 **Live demo:** [web-tau-silk-53.vercel.app](https://web-tau-silk-53.vercel.app)
 **Demo clinic:** Bright Smile Dental (fictional)
 
